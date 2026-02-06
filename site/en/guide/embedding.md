@@ -199,9 +199,9 @@ be a [TSV file](https://en.wikipedia.org/wiki/Tab-separated_values)
 (shown in bold) and subsequent lines contain the metadata values. For example:
 
 <code>
-<b>Word<span style="color:#800;">\t</span>Frequency</b><br/>
-  Airplane<span style="color:#800;">\t</span>345<br/>
-  Car<span style="color:#800;">\t</span>241<br/>
+<b>Word<span style="color:#e06c75;">\t</span>Frequency</b><br/>
+  Airplane<span style="color:#e06c75;">\t</span>345<br/>
+  Car<span style="color:#e06c75;">\t</span>241<br/>
   ...
 </code>
 
@@ -222,19 +222,19 @@ be filled, as shown below.
 
 <table style="border: none;">
 <tr style="background-color: transparent;">
-  <td style="border: 1px solid black">0</td>
-  <td style="border: 1px solid black">1</td>
-  <td style="border: 1px solid black">2</td>
+  <td style="border: 1px solid #888">0</td>
+  <td style="border: 1px solid #888">1</td>
+  <td style="border: 1px solid #888">2</td>
 </tr>
 <tr style="background-color: transparent;">
-  <td style="border: 1px solid black">3</td>
-  <td style="border: 1px solid black">4</td>
-  <td style="border: 1px solid black">5</td>
+  <td style="border: 1px solid #888">3</td>
+  <td style="border: 1px solid #888">4</td>
+  <td style="border: 1px solid #888">5</td>
 </tr>
 <tr style="background-color: transparent;">
-  <td style="border: 1px solid black">6</td>
-  <td style="border: 1px solid black">7</td>
-  <td style="border: 1px solid black"></td>
+  <td style="border: 1px solid #888">6</td>
+  <td style="border: 1px solid #888">7</td>
+  <td style="border: 1px solid #888"></td>
 </tr>
 </table>
 
